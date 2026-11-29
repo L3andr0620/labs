@@ -1,2 +1,2 @@
-# pentest-reports
-A collection of professional pentesting reports, root-cause analyses, and technical documentation from simulated lab environments
+# labs
+A collection of documented technical labs covering cybersecurity, networking, and systems administration.
